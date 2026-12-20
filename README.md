@@ -1,18 +1,47 @@
-# 💫 About Me:
-strong interest in Data Science, Machine Learning, and Artificial Intelligence<br>motivated to grow in the Gen AI / Data Science domain.<br>project experience in Python, data preprocessing, ML algorithms, and model building, along with a good understanding of programming fundamentals and problem-solving<br>
+# Shreepad Sharnarthi
 
+**Full-Stack Developer — Django, FastAPI, React**  
+Pune, India · Remote worldwide
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shreepad._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/shreepadsharnarthi) 
+I build websites, dashboards, REST APIs and practical AI integrations for agencies, startups and small businesses.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![CrateDB](https://img.shields.io/badge/CrateDB-009DC7?style=for-the-badge&logo=CrateDB&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shreepad-Sharnarthi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Shreepad-Sharnarthi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shreepad-Sharnarthi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Production experience at **Markytics.AI** with **100+ tracked tasks** across Django and FastAPI/PostgreSQL enterprise systems, including a quality/production management system and a telemetry monitoring platform using Docker, Redis, RabbitMQ and Prometheus.
 
----
-[![](https://visitcount.itsvg.in/api?id=Shreepad-Sharnarthi&icon=0&color=0)](https://visitcount.itsvg.in)
+## What I build
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- **Business websites** — responsive sites, landing pages and enquiry forms
+- **Dashboards & internal tools** — admin panels, reports and CSV/Excel workflows
+- **APIs & Python backends** — Django REST / FastAPI, JWT auth, PostgreSQL, Docker and tests
+- **Bug fixes, automation & AI features** — Python automation and Gemini/LLM API integration
+
+Start with a small paid trial task ($100–250) before committing to a larger project. Async-first communication with evening-IST overlap for US morning calls.
+
+## Selected projects
+
+- **[HR Analytics & Employee Management System](https://github.com/Shreepad-Sharnarthi/HR-Analytics-Employee-Management-System)** — Django, DRF, Pandas, Bootstrap, Chart.js. Role-based access, REST APIs, CSV import/export and HR KPI dashboard.
+- **[Library Management System](https://github.com/Shreepad-Sharnarthi/Library-management-System)** — React, Vite, Django REST Framework, PostgreSQL, JWT. Book, member and borrowing workflows with dashboard and reporting.
+- **[Egret — AI-Powered Precision Agriculture](https://github.com/Shreepad-Sharnarthi/AI-Powered-Precision-Agriculture-Platform-Egret-)** — Python, Flask, Gemini API, Pandas, NumPy. Contextual crop recommendations from structured agricultural data.
+- **[Customer Shopping Behavior Analytics Dashboard](https://github.com/Shreepad-Sharnarthi/Customer-Shopping-Behavior-Analytics-Dashboard)** — Python, SQL, Pandas, NumPy, Power BI.
+
+**MachineGuard AI** — async FastAPI + PostgreSQL + SQLAlchemy/Alembic + React industrial monitoring platform with automated tests. Code available on request.
+
+## Tech stack
+
+**Backend:** Python, Django, Django REST Framework, FastAPI, Flask, REST APIs, JWT, SQLAlchemy  
+**Frontend:** React, JavaScript, HTML, CSS, Bootstrap  
+**Databases:** PostgreSQL, MySQL, SQLite, SQL Server, Alembic  
+**DevOps & tools:** Docker, Git, GitLab, Nginx, Linux, Redis, RabbitMQ, Prometheus, Postman  
+**Data & AI:** Pandas, NumPy, scikit-learn, Gemini API, Power BI
+
+## Background
+
+- Python Software Developer Intern — Markytics.AI, Pune (Aug–Nov 2026)
+- Python Full Stack Intern — QSpiders CampusConnect, Pune (Feb–Jul 2026)
+- B.Tech, Computer Science and Engineering — DBATU (2026)
+- Co-author, IEEE ICEFEET 2026 Best Paper Award (AI/ML for Healthcare)
+
+## Contact
+
+- Portfolio: https://shreepad-portfolio.vercel.app/
+- LinkedIn: https://linkedin.com/in/shreepadsharnarthi
+- Email: sharnarthim@gmail.com
